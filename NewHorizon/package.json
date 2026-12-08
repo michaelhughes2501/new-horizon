@@ -9,35 +9,42 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "@expo/metro-runtime": "~57.0.8",
+    "@expo/metro-runtime": "~58.0.18",
     "@expo/vector-icons": "^15.0.2",
     "@react-navigation/bottom-tabs": "^7.18.14",
     "@react-navigation/native": "^7.3.14",
     "@supabase/supabase-js": "^2.112.0",
-    "expo": "~57.0.33",
-    "expo-constants": "~57.0.8",
-    "expo-device": "~57.0.2",
-    "expo-font": "~57.0.1",
-    "expo-notifications": "~57.0.25",
-    "expo-secure-store": "~57.0.4",
-    "expo-splash-screen": "~57.0.11",
-    "expo-status-bar": "~57.0.1",
-    "react": "19.2.3",
-    "react-dom": "19.2.3",
-    "react-native": "0.86.3",
-    "react-native-gesture-handler": "~2.32.0",
-    "react-native-safe-area-context": "~5.7.0",
-    "react-native-screens": "~4.26.0",
+    "expo": "~58.1.1",
+    "expo-constants": "~58.0.16",
+    "expo-device": "~58.0.5",
+    "expo-font": "~58.0.12",
+    "expo-notifications": "~58.1.11",
+    "expo-secure-store": "~58.0.3",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.30.1",
     "react-native-url-polyfill": "^4.0.0",
     "react-native-web": "^0.21.2"
   },
   "devDependencies": {
-    "@types/react": "~19.2.18",
-    "typescript": "~6.0.3"
+    "@types/react": "~19.3.0",
+    "typescript": "~7.0.2"
   },
   "private": true,
   "overrides": {
     "uuid": "11.1.1",
-    "brace-expansion": "1.1.21"
+    "minimatch": "11.0.11"
+  },
+  "expo": {
+    "install": {
+      "exclude": [
+        "typescript"
+      ]
+    }
   }
 }
