@@ -13,7 +13,7 @@ The app lives under [`NewHorizon/`](./NewHorizon). **Open the repository root in
 The authoritative versions live in `NewHorizon/package.json` — check there if anything below drifts. At time of writing:
 
 - Expo SDK 58 (`expo: ~58.1.1`), React Native `0.88.1`, React `19.3.0`, `react-native-gesture-handler ~3.3.0`
-- TypeScript `~6.0.3` (strict mode, `extends "expo/tsconfig.base"`)
+- TypeScript `~7.0.2` (strict mode, `extends "expo/tsconfig.base"`; excluded from `expo install --check` via `expo.install.exclude`, since SDK 58 still recommends 6.x)
 - Navigation: `@react-navigation/native` + `@react-navigation/bottom-tabs` (v7.x)
 - Supabase JS client (`@supabase/supabase-js ^2.112.0`) + `expo-secure-store` for token storage
 - Push: `expo-notifications` + `expo-device`
