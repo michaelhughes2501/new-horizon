@@ -15,7 +15,7 @@
     "expo": "~54.0.33",
     "expo-constants": "~18.0.13",
     "expo-device": "~8.0.10",
-    "expo-notifications": "~0.32.16",
+    "expo-notifications": "~0.32.17",
     "expo-secure-store": "~15.0.8",
     "expo-status-bar": "~3.0.9",
     "react": "19.1.0",
@@ -29,5 +29,11 @@
     "@types/react": "~19.1.0",
     "typescript": "~5.9.2"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "image-size": "^2.0.3",
+    "tar": "^8.1.7",
+    "ws": "^8.18.0",
+    "postcss": "^8.5.23"
+  }
 }
